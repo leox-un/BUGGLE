@@ -8,4 +8,14 @@ public class SceneManager : MonoBehaviour
     {
         LoadScene(GetActiveScene().name);
     }
+
+    public void SwitchMainMenu()
+    {
+        LoadScene("MainMenu");
+    }
+
+     public void SwitchGameScene()
+    {
+        LoadScene("SampleScene");
+    }
 }
