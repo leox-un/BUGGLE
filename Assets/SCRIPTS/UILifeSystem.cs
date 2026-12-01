@@ -15,9 +15,8 @@ public class UILifeSystem : MonoBehaviour
     {
         
         // Find all children of the object and add their sprites to an array 
-        int lives = transform.childCount;
-        HP = new GameObject[lives];
-        HPSprites = new SpriteRenderer[lives];
+        HP = new GameObject[transform.childCount];
+        HPSprites = new SpriteRenderer[transform.childCount];
 
         for (int i = 0; i < transform.childCount; i++)
         {
