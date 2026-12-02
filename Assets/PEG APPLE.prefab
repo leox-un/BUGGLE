@@ -143,6 +143,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BreakableBallScript
   sprRenderer: {fileID: 7610692977263366237}
+  particles: {fileID: 0}
   timesHitCounter: 0
   currentHitState: -1
   hitStates:
@@ -150,5 +151,3 @@ MonoBehaviour:
     sprite: {fileID: -353375850426154458, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
   - hitGreaterThan: 2
     sprite: {fileID: 7944693023142000602, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
-  - hitGreaterThan: 3
-    sprite: {fileID: 0}

@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: particles
       value: 
       objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: -4826109321505348936, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
     - target: {fileID: 4509296903045437334, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
       propertyPath: m_Name
       value: buggle pegs tp_1 (2)
@@ -180,6 +184,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+--- !u!4 &93240119 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+  m_PrefabInstance: {fileID: 1587556476}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &115756535
 GameObject:
   m_ObjectHideFlags: 0
@@ -353,6 +362,10 @@ PrefabInstance:
       propertyPath: particles
       value: 
       objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: -4826109321505348936, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
     - target: {fileID: 4509296903045437334, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
       propertyPath: m_Name
       value: buggle pegs tp_1 (3)
@@ -487,6 +500,7 @@ Transform:
   - {fileID: 437088319}
   - {fileID: 858460390}
   - {fileID: 1577985451}
+  - {fileID: 93240119}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &379000121
@@ -501,6 +515,14 @@ PrefabInstance:
       propertyPath: particles
       value: 
       objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: hitStates.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: -4826109321505348936, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
     - target: {fileID: 4509296903045437334, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
       propertyPath: m_Name
       value: buggle pegs tp_1 (1)
@@ -511,7 +533,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.81063986
+      value: -1.22
       objectReference: {fileID: 0}
     - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3134,6 +3156,71 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
   m_PrefabInstance: {fileID: 285193976}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1587556476
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 369757418}
+    m_Modifications:
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: particles
+      value: 
+      objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: -4826109321505348936, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
+    - target: {fileID: 4509296903045437334, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_Name
+      value: buggle pegs tp_1 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.81063986
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7956158343778914740, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
 --- !u!1001 &1772077838
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3566,6 +3653,10 @@ PrefabInstance:
       propertyPath: particles
       value: 
       objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 2999742794980497710, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: -4826109321505348936, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
     - target: {fileID: 4509296903045437334, guid: 5aeb407af40fa994d843c56b5db3a7ea, type: 3}
       propertyPath: m_Name
       value: buggle pegs tp_1
@@ -3671,6 +3762,10 @@ PrefabInstance:
       propertyPath: particles
       value: 
       objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 2122502168508490462, guid: 0e4d222f26b581c408d448700f3b36ad, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: 1631460059131636237, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3806,6 +3901,10 @@ PrefabInstance:
       propertyPath: particles
       value: 
       objectReference: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
+    - target: {fileID: 6491568904722270625, guid: f97854e42487a9845a923d2cb2aaca8e, type: 3}
+      propertyPath: hitStates.Array.data[2].sprite
+      value: 
+      objectReference: {fileID: 7944693023142000602, guid: 5d940371b00a42c4ba3dcd0831a19a08, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
