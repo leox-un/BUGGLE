@@ -143,7 +143,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BreakableBallScript
   sprRenderer: {fileID: 7610692977263366237}
-  particles: {fileID: 0}
+  particles: {fileID: 5584503800399843308, guid: 1be5c5e67e4540e46a3a3abd3be01e20, type: 3}
   timesHitCounter: 0
   currentHitState: -1
   hitStates:
