@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 45988156282101301}
   - component: {fileID: 4442513330349060180}
   m_Layer: 0
-  m_Name: rock pegs_0
+  m_Name: PEG ROCK RECTANGLE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -1044,6 +1044,7 @@ GameObject:
   - component: {fileID: 1397524727}
   - component: {fileID: 1397524726}
   - component: {fileID: 1397524728}
+  - component: {fileID: 1397524729}
   m_Layer: 0
   m_Name: buggle title_0
   m_TagString: Untagged
@@ -1148,6 +1149,25 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!320 &1397524729
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1397524725}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 0e9d5a145eb730f42b32735c77d09274, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -7944118673083027145, guid: 0e9d5a145eb730f42b32735c77d09274, type: 2}
+    value: {fileID: 1397524728}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &1573001522
 GameObject:
   m_ObjectHideFlags: 0
