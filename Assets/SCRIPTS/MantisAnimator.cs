@@ -12,27 +12,35 @@ public class MantisAnimator : MonoBehaviour
 
     void Update()
     {
-        if(launcher.angle <= -120)
-        {
-            animator.SetBool("mouseIsOnLeft", true);
-            animator.SetBool("mouseIsOnRight", false);
-            animator.SetBool("mouseIsInMiddle", false);
-            //Debug.Log("MouseIsOnLeft");
-        }
-
-        if (launcher.angle >= -120 && launcher.angle <= -80)
+        if(!launcher.isActiveAndEnabled)
         {
             animator.SetBool("mouseIsInMiddle", true);
-            animator.SetBool("mouseIsOnLeft", false);
-            animator.SetBool("mouseIsOnRight", false);
-            //Debug.Log("MouseIsInMiddle");
         }
-        if (launcher.angle >= -80)
+        else
         {
-            animator.SetBool("mouseIsOnRight", true);
-            animator.SetBool("mouseIsOnLeft", false);
-            animator.SetBool("mouseIsInMiddle", false);
-            //Debug.Log("MouseIsOnRight");
+            if(launcher.GetClampedAngle() <= -130)
+            {
+                animator.SetBool("mouseIsOnLeft", true);
+                animator.SetBool("mouseIsOnRight", false);
+                animator.SetBool("mouseIsInMiddle", false);
+                //Debug.Log("MouseIsOnLeft");
+            }
+            
+            if (launcher.GetClampedAngle() >= -130 && launcher.angle <= -60)
+            {
+                animator.SetBool("mouseIsInMiddle", true);
+                animator.SetBool("mouseIsOnLeft", false);
+                animator.SetBool("mouseIsOnRight", false);
+                //Debug.Log("MouseIsInMiddle");
+            }
+            
+            if (launcher.GetClampedAngle() >= -60)
+            {
+                animator.SetBool("mouseIsOnRight", true);
+                animator.SetBool("mouseIsOnLeft", false);
+                animator.SetBool("mouseIsInMiddle", false);
+                //Debug.Log("MouseIsOnRight");
+            }
         }
     }
 }

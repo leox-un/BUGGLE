@@ -22,7 +22,7 @@ public class UILifeSystem : MonoBehaviour
         {
             HP[i] = transform.GetChild(i).gameObject;
             HPSprites[i] = HP[i].GetComponent<SpriteRenderer>();
-            Debug.Log("hi im life " + i);
+            // Debug.Log("hi im life " + i);
         }
 
         ballsLeft = launcher.maxBalls;

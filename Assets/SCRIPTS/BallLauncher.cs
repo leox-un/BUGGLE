@@ -28,6 +28,7 @@ public class BallLauncher : MonoBehaviour
     [SerializeField] float centerAngle;
     [SerializeField] float maximumRotation;
     public float angle;
+    private float clampedAngle;
     
     [Header("State Tracking")]
     [SerializeField] public int maxBalls = 10;
@@ -80,7 +81,7 @@ public class BallLauncher : MonoBehaviour
         float clampedDifference = Mathf.Clamp(difference, -maximumRotation, maximumRotation);
         //clamps the difference to the maximum rotation angle (so you can't aim upwards)
 
-        float clampedAngle = centerAngle + clampedDifference;
+        clampedAngle = centerAngle + clampedDifference;
         //adds the clamped difference to move the launcher
 
         transform.rotation = Quaternion.Euler(new Vector3(0, 0, clampedAngle));
@@ -125,6 +126,12 @@ public class BallLauncher : MonoBehaviour
 
         ballCloneRB.AddForce(-spawnLocation.up * launcherForce, ForceMode2D.Impulse);
         //adds force down and multiplied by the launcherForce variable.
+    }
+
+    // Getter for the clamped angle 
+    public float GetClampedAngle()
+    {
+        return clampedAngle;
     }
 
 }
