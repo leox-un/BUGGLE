@@ -6,7 +6,7 @@ using UnityEngine.Events;
 
 public class BreakableBallScript : MonoBehaviour
 {
-    private int framesBeforeDestruction = 40;
+    private int framesBeforeDestruction = 200;
     
     [Header("Refs")]
     public SpriteRenderer sprRenderer;
@@ -17,8 +17,8 @@ public class BreakableBallScript : MonoBehaviour
     [SerializeField] int timesHitCounter = 0;
     [SerializeField] int currentHitState = -1;
     private GameObject ball;
-    private Vector3 lastFrameBallPosition;
     private int stuckBallFrames = 0;
+    private bool touchingBall;
     
     // [Tooltip("Last HitState is always dead hit state, and doesnt need a Sprite.")]
     public List<HitState> hitStates = new();
@@ -27,7 +27,7 @@ public class BreakableBallScript : MonoBehaviour
     {
         // callback for destroy on the final hitstate's onEnterHitState
         if (hitStates.Count <= 0) return;
-        hitStates[^1].onEnterHitState ??= () => StartCoroutine(destroyPeg()); //Destroy(gameObject);
+        hitStates[^1].onEnterHitState ??= () => StartCoroutine(DestroyPeg()); //Destroy(gameObject);
     }
 
     void Start()
@@ -38,38 +38,38 @@ public class BreakableBallScript : MonoBehaviour
 
     void FixedUpdate()
     {
-        // above all, ONLY IF THERE IS A BALL ATTACHED...
-        if(ball != null)
+        if (touchingBall)
         {
-            // 1. is ball in the same position as last frame? if yes, increment, if no reset
-            if (ball.transform.position == lastFrameBallPosition)
-            {
-                stuckBallFrames++;
-            }
-            else
-            {
-                stuckBallFrames = 0;
-            }
-
-            // 2. is the increment over threshold? destroy this peg if so
-            if (stuckBallFrames >= framesBeforeDestruction)
-            {
-                Destroy(gameObject);
-            }
-
-            // 3. Record position of the ball this frame
-            lastFrameBallPosition = ball.transform.position;
+            stuckBallFrames++;
+            Debug.Log("stuck for " + stuckBallFrames);
+        }
+        
+        if(stuckBallFrames >= framesBeforeDestruction)
+        {
+            Destroy(gameObject);
         }
     }
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        if (!other.gameObject.CompareTag("Ball") || other.gameObject == ball) return; //if the other game object is hit with an object with the ball tag
+        if (!other.gameObject.CompareTag("Ball")) return; //if the other game object is hit with an object with the ball tag
         
+        touchingBall = true;
+
+        if (other.gameObject == ball) return;
+
         ball = other.gameObject;
         timesHitCounter++; //add one to the times hit counter
 
         TryHitTransition(timesHitCounter);
+    }
+
+    void OnCollisionExit2D(Collision2D other)
+    {
+        if (other.gameObject.CompareTag("Ball"))
+        {
+            touchingBall = false;
+            stuckBallFrames = 0;        }
     }
 
     public void TryHitTransition(int hitCount)
@@ -88,14 +88,12 @@ public class BreakableBallScript : MonoBehaviour
         hitStates[currentHitState].onEnterHitState?.Invoke(); // callback
     }
 
-    IEnumerator destroyPeg()
+    IEnumerator DestroyPeg()
     {
         // Waits until ball is destroyed to destroy the peg
         yield return new WaitUntil(() => ball == null);
         Destroy(gameObject);
     }
-
-
 
     [Serializable]
     public class HitState

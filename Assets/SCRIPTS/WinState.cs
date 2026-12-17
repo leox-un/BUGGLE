@@ -11,6 +11,7 @@ public class WinState : MonoBehaviour
     [SerializeField] Sprite two50; 
     [SerializeField] Sprite three75; 
     [SerializeField] Sprite four100; 
+    public GameObject loseScreen;
 
     private float twentyFiveProgress;
     private float fiftyProgress;
@@ -33,6 +34,7 @@ public class WinState : MonoBehaviour
         {
             progressBar.sprite = four100;
             winScreen.SetActive(true);
+            loseScreen.SetActive(false);
         }
         else if (winPegsLeft <= seventyFiveProgress)
         {

@@ -1079,6 +1079,7 @@ MonoBehaviour:
   two50: {fileID: 21300000, guid: 31b6dfb550a955f42ac49549234f05b2, type: 3}
   three75: {fileID: 21300000, guid: 0075221af5761424390774b0bea2485f, type: 3}
   four100: {fileID: 21300000, guid: 605f81cb76e6df0468db8189178157fd, type: 3}
+  loseScreen: {fileID: 2007270813}
 --- !u!4 &369757418
 Transform:
   m_ObjectHideFlags: 0
@@ -2760,7 +2761,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1073973472}
         m_TargetAssemblyTypeName: SceneManager, Assembly-CSharp
-        m_MethodName: SwitchMainMenu
+        m_MethodName: NextLevel
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4391,7 +4392,7 @@ Transform:
   m_GameObject: {fileID: 1045554528}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.34605, y: -1.47, z: 0}
+  m_LocalPosition: {x: 1.37, y: -1.5, z: 0}
   m_LocalScale: {x: 0.93921196, y: 0.9249057, z: 0.960143}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4496,6 +4497,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6a03e0cab0cbea4dba7e78d8ef87c36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManager
+  nextLevel: MainMenu
 --- !u!4 &1073973473
 Transform:
   m_ObjectHideFlags: 0
