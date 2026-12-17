@@ -69,7 +69,8 @@ public class BreakableBallScript : MonoBehaviour
         if (other.gameObject.CompareTag("Ball"))
         {
             touchingBall = false;
-            stuckBallFrames = 0;        }
+            stuckBallFrames = 0;        
+        }
     }
 
     public void TryHitTransition(int hitCount)
