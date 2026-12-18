@@ -4497,7 +4497,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6a03e0cab0cbea4dba7e78d8ef87c36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneManager
-  nextLevel: MainMenu
+  nextLevel: Level2
 --- !u!4 &1073973473
 Transform:
   m_ObjectHideFlags: 0
